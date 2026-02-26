@@ -1,0 +1,35 @@
+# Tipo de tracker utilizado (BoT-SORT)
+tracker_type: botsort
+
+# Limiar alto para aceitar detecções com confiança maior
+track_high_thresh: 0.25
+
+# Limiar baixo para manter o track mesmo quando a confiança cai
+track_low_thresh: 0.1
+
+# Confiança mínima necessária para criar um novo track
+new_track_thresh: 0.25
+
+# Tempo (em frames) que um track permanece ativo sem detecções
+track_buffer: 120
+
+# Limiar de associação entre detecção e track existente
+match_thresh: 0.7
+
+# Habilita fusão da pontuação de detecção com informação do tracker
+fuse_score: True
+
+# Método de compensação de movimento da câmera
+gmc_method: sparseOptFlow
+
+# IoU mínimo para considerar proximidade de dois tracks
+proximity_thresh: 0.5
+
+# Limiar de similaridade visual (ReID) para associar aparências
+appearance_thresh: 0.4
+
+# Ativa o módulo de ReID
+with_reid: True
+
+# Caminho para o modelo de ReID utilizado
+model: a
